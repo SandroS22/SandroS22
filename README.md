@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi! My name is Sandro.<br><br>Currently working with Java and Golang
+Currently working with Java and Golang
 
 
 ## 🌐 Socials:
